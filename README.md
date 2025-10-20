@@ -1,2 +1,2 @@
 # ChessMoveValidator2.0
-Using the "ChessMoveValidatorLogic" I reused and put each pieces moving logic into its own respective 
+Using the "ChessMoveValidatorLogic" I reused and put each pieces moving logic into its own respective file. Each piece has it's own setters and getters for their coordinates. The program takes in 2 user inputs, the first being an initial position, the second being a taget position. The user also can choose between two colors White or Black to match chess piece coloring convention. The program then runs and checks each piece created (with its initial position) to a target position. At the end the user is asked if they want to select a new piece (i.e, start again)
